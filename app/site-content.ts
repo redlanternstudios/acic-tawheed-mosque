@@ -158,13 +158,13 @@ export const routePages: Record<string, PageContent> = {
     title: "Classes that are easy to find and easy to join.",
     eyebrow: "Classes",
     lead:
-      "Join the community for Quran, Tafsir, Arabic, and children’s learning throughout the week.",
+      "Join the community for Quran, Tafseer, Arabic, and children’s learning throughout the week.",
     actions: [
       { href: "/contact", label: "Ask about classes", variant: "primary" },
       { href: "/visit", label: "Plan your visit", variant: "secondary" },
     ],
     panels: [
-      { title: "Quran & Tafsir", body: "Thursdays after Isha prayer with Mufti Shakib Nawabi." },
+      { title: "Quran & Hadith Tafseer", body: "Thursdays after Isha prayer with Mufti Shakib Nawabi. Tafseer is the commentary and explanation of Hadith." },
       { title: "Quran & Arabic", body: "Every day between Asr and Isha." },
       { title: "Children’s class", body: "Saturdays, 9:00 AM–1:00 PM. Ages 6–15." },
     ],
@@ -174,7 +174,7 @@ export const routePages: Record<string, PageContent> = {
         body:
           "All are welcome to join. Please contact the mosque to confirm current class details before attending.",
         cards: [
-          { title: "Thursday · Quran & Tafsir", body: "After Isha prayer, with Mufti Shakib Nawabi." },
+          { title: "Thursday · Quran & Hadith Tafseer", body: "After Isha prayer, with Mufti Shakib Nawabi. Tafseer is the commentary and explanation of Hadith." },
           { title: "Daily · Quran & Arabic", body: "Lessons are held daily between Asr and Isha." },
           { title: "Saturday · Children’s class", body: "9:00 AM–1:00 PM for ages 6–15. Older youth are encouraged to join and support younger students as positive examples in the community." },
         ],
