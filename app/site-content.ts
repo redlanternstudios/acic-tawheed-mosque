@@ -158,25 +158,25 @@ export const routePages: Record<string, PageContent> = {
     title: "Classes that are easy to find and easy to join.",
     eyebrow: "Classes",
     lead:
-      "Arabic, Quran, Farsi, family learning, and beginner support should all feel organized, not buried.",
+      "Join the community for Quran, Tafsir, Arabic, and children’s learning throughout the week.",
     actions: [
-      { href: "/learn", label: "Learning hub", variant: "primary" },
-      { href: "/faq", label: "Common questions", variant: "secondary" },
+      { href: "/contact", label: "Ask about classes", variant: "primary" },
+      { href: "/visit", label: "Plan your visit", variant: "secondary" },
     ],
     panels: [
-      { title: "Arabic", body: "A steady path from basics into confidence." },
-      { title: "Quran", body: "Recitation, memorization, and meaning side by side." },
-      { title: "Family", body: "Children and parents learning together should feel natural." },
+      { title: "Quran & Tafsir", body: "Thursdays after Isha prayer with Mufti Shakib Nawabi." },
+      { title: "Quran & Arabic", body: "Every day between Asr and Isha." },
+      { title: "Children’s class", body: "Saturdays, 9:00 AM–1:00 PM. Ages 6–15." },
     ],
     sections: [
       {
-        title: "Why this matters",
+        title: "Weekly class schedule",
         body:
-          "Good learning pages reduce hesitation. When a class is easy to understand, more people will actually show up.",
+          "All are welcome to join. Please contact the mosque to confirm current class details before attending.",
         cards: [
-          { title: "Beginner friendly", body: "No one should feel behind before they even arrive." },
-          { title: "Family centered", body: "Parents need to see where their kids fit in." },
-          { title: "Clear cadence", body: "Weekly rhythm beats a pile of flyers." },
+          { title: "Thursday · Quran & Tafsir", body: "After Isha prayer, with Mufti Shakib Nawabi." },
+          { title: "Daily · Quran & Arabic", body: "Lessons are held daily between Asr and Isha." },
+          { title: "Saturday · Children’s class", body: "9:00 AM–1:00 PM for ages 6–15. Older youth are encouraged to join and support younger students as positive examples in the community." },
         ],
       },
     ],
